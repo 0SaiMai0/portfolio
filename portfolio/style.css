@@ -1,0 +1,312 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:white;
+    background:#000;
+
+    background-image:
+    radial-gradient(circle at 25% 25%, #111 2px, transparent 2px),
+    radial-gradient(circle at 75% 75%, #111 2px, transparent 2px),
+    linear-gradient(
+        30deg,
+        #0f0f0f 12%,
+        transparent 12.5%,
+        transparent 87%,
+        #0f0f0f 87.5%
+    ),
+    linear-gradient(
+        150deg,
+        #0f0f0f 12%,
+        transparent 12.5%,
+        transparent 87%,
+        #0f0f0f 87.5%
+    );
+
+    background-size:80px 140px;
+}
+
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:rgba(0,0,0,.85);
+    backdrop-filter:blur(10px);
+
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    font-size:1.3rem;
+    font-weight:700;
+    color:#ffb400;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ffb400;
+}
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero h1 span{
+    color:#ffb400;
+}
+
+.hero h2{
+    color:#bbb;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#d1d1d1;
+}
+
+.hero-buttons{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.discord-btn,
+.project-btn{
+    padding:14px 28px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.discord-btn{
+    background:#5865F2;
+    color:white;
+}
+
+.project-btn{
+    background:#ffb400;
+    color:black;
+}
+
+.discord-btn:hover,
+.project-btn:hover{
+    transform:translateY(-4px);
+}
+
+.section{
+    padding:120px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:60px;
+    color:#ffb400;
+}
+
+.about-container{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    color:#ddd;
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    background:#111;
+    border:1px solid #222;
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+    border-color:#ffb400;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background:#111;
+    border-radius:15px;
+    overflow:hidden;
+    border:1px solid #222;
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+.project-card img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.project-card h3{
+    padding:20px;
+    text-align:center;
+}
+
+.contact-container{
+    max-width:700px;
+    margin:auto;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+input,
+textarea{
+    padding:15px;
+    background:#111;
+    border:1px solid #222;
+    color:white;
+    border-radius:8px;
+}
+
+button{
+    padding:15px;
+    border:none;
+    background:#ffb400;
+    color:black;
+    font-weight:700;
+    cursor:pointer;
+    border-radius:8px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+footer{
+    padding:30px;
+    text-align:center;
+    border-top:1px solid #222;
+    color:#888;
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+}
+
+.discord-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    background:#5865F2;
+    color:white !important;
+
+    transition:.3s;
+}
+
+.discord-icon i{
+    font-size:1.25rem;
+}
+
+.discord-icon:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 15px rgba(88,101,242,.6);
+}
+
+.skill-card{
+    background:#111;
+    border:1px solid #222;
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+    transition:.3s;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill-card i{
+    font-size:2rem;
+    color:#ffb400;
+}
+
+.skill-card h3{
+    font-size:1.2rem;
+}
